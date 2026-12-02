@@ -1,8 +1,8 @@
 {
   "type": "react",
   "name": {
-    "ar": "نوفاجلاس",
-    "en": "NovaGlasses"
+    "ar": "نوفاجلاس ريأكت",
+    "en": "NovaGlasses React"
   },
   "repository": "https://github.com/Wttcss/nova-theme-react",
   "author_email": "support@salla.sa",
