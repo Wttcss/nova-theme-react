@@ -4,7 +4,7 @@
     "ar": "نوفاجلاس",
     "en": "NovaGlasses"
   },
-  "repository": "https://github.com/Wttcss/nova-theme",
+  "repository": "https://github.com/Wttcss/nova-theme-react",
   "author_email": "support@salla.sa",
   "features": [
     "mega-menu",
@@ -2575,7 +2575,7 @@
       "is_default": false
     }
   ],
-  "support_url": "https://github.com/Wttcss/nova-theme",
+  "support_url": "https://github.com/Wttcss/nova-theme-react",
   "description": {
     "ar": "ثيم React مخصص لمتاجر النظارات: التسوق حسب شكل الإطار، دليل شكل الوجه، مقارنة مقاس الإطار مع مقاس العميل، وحركات هادئة تحترم إعداد تقليل الحركة.",
     "en": "A React theme built for eyewear stores: shop by frame shape, a face-shape guide, frame size compared with the customer's own size, and calm motion that respects reduced-motion settings."
