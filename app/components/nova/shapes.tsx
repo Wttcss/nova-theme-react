@@ -36,7 +36,6 @@ export function FrameShape({ shape, className }: { shape: FrameShapeName; classN
       <path d={d} />
       <path d={d} transform="translate(124 0)" />
       <path d="M100 44c8-8 16-8 24 0" />
-      <path d="M12 38L2 32M236 38l10-6" />
     </svg>
   );
 }

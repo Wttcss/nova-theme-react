@@ -506,10 +506,10 @@
           "required": false,
           "format": "text",
           "description": null,
-          "placeholder": null,
+          "placeholder": "Eyewear, sized for you",
           "minLength": 0,
           "maxLength": 200,
-          "value": "Eyewear, sized for you"
+          "value": null
         },
         {
           "type": "string",
@@ -520,10 +520,10 @@
           "required": false,
           "format": "text",
           "description": null,
-          "placeholder": null,
+          "placeholder": "Find the frame that fits your face",
           "minLength": 0,
           "maxLength": 200,
-          "value": "Find the frame that fits your face"
+          "value": null
         },
         {
           "type": "string",
@@ -534,10 +534,10 @@
           "required": false,
           "format": "textarea",
           "description": null,
-          "placeholder": null,
+          "placeholder": "Shop by frame shape, check the size against your own glasses, and compare before you buy.",
           "minLength": 0,
           "maxLength": 400,
-          "value": "Shop by frame shape, check the size against your own glasses, and compare before you buy."
+          "value": null
         },
         {
           "type": "string",
@@ -548,10 +548,10 @@
           "required": false,
           "format": "text",
           "description": null,
-          "placeholder": null,
+          "placeholder": "Find my frame",
           "minLength": 0,
           "maxLength": 200,
-          "value": "Find my frame"
+          "value": null
         },
         {
           "type": "string",
@@ -596,10 +596,10 @@
           "required": false,
           "format": "textarea",
           "description": null,
-          "placeholder": null,
+          "placeholder": "Shop by frame shape • Know your size • Compare frames",
           "minLength": 0,
           "maxLength": 400,
-          "value": "Shop by frame shape • Know your size • Compare frames"
+          "value": null
         }
       ]
     },
@@ -622,10 +622,10 @@
           "required": false,
           "format": "text",
           "description": null,
-          "placeholder": null,
+          "placeholder": "Shop by frame shape",
           "minLength": 0,
           "maxLength": 200,
-          "value": "Shop by frame shape"
+          "value": null
         },
         {
           "type": "items",
@@ -661,10 +661,10 @@
           "required": false,
           "format": "text",
           "description": null,
-          "placeholder": null,
+          "placeholder": "Know your glasses size",
           "minLength": 0,
           "maxLength": 200,
-          "value": "Know your glasses size"
+          "value": null
         },
         {
           "type": "string",
@@ -675,10 +675,10 @@
           "required": false,
           "format": "textarea",
           "description": null,
-          "placeholder": null,
+          "placeholder": "Look inside the temple of a pair that fits you. The three numbers are lens width, bridge and temple length in millimetres.",
           "minLength": 0,
           "maxLength": 400,
-          "value": "Look inside the temple of a pair that fits you. The three numbers are lens width, bridge and temple length in millimetres."
+          "value": null
         }
       ]
     },
@@ -701,10 +701,10 @@
           "required": false,
           "format": "text",
           "description": null,
-          "placeholder": null,
+          "placeholder": "See the difference",
           "minLength": 0,
           "maxLength": 200,
-          "value": "See the difference"
+          "value": null
         },
         {
           "type": "string",
@@ -737,10 +737,10 @@
           "required": false,
           "format": "text",
           "description": null,
-          "placeholder": null,
+          "placeholder": "Clear lens",
           "minLength": 0,
           "maxLength": 200,
-          "value": "Clear lens"
+          "value": null
         },
         {
           "type": "string",
@@ -751,10 +751,10 @@
           "required": false,
           "format": "text",
           "description": null,
-          "placeholder": null,
+          "placeholder": "Tinted lens",
           "minLength": 0,
           "maxLength": 200,
-          "value": "Tinted lens"
+          "value": null
         }
       ]
     },
@@ -777,10 +777,10 @@
           "required": false,
           "format": "text",
           "description": null,
-          "placeholder": null,
+          "placeholder": "Which frame suits your face?",
           "minLength": 0,
           "maxLength": 200,
-          "value": "Which frame suits your face?"
+          "value": null
         }
       ]
     },
